@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091792794167",
+    "project_id": "online-exam-system-269b3",
+    "storage_bucket": "online-exam-system-269b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091792794167:android:1c8a2bc152775147cbc5b2",
+        "android_client_info": {
+          "package_name": "com.example.online_exam_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ7wZfEckr1govG7VEY70sz493v-ak8-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
