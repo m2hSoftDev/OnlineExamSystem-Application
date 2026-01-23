@@ -20,9 +20,9 @@ A robust, 24/7 online examination platform built with Flutter. Designed for high
 
 ## 📸 Screenshots
 
-| Student Dashboard | Exam Interface | Result Analytics |
+| Student Dashboard 
 | :---: | :---: | :---: |
-| <img src="assets/dashboard.png" width="200"> | <img src="assets/exam.png" width="200"> | <img src="assets/results.png" width="200"> |
+| <img width="200"  alt="Screenshot 2026-01-23 162656" src="https://github.com/user-attachments/assets/ad979307-eb98-46d9-8d6a-8c603918ead0" />
 
 <img width="499" height="602" alt="Screenshot 2026-01-23 161416" src="https://github.com/user-attachments/assets/f7cb7a92-ceff-4f7a-a500-52c19efb445e" />
 <img width="500" height="604" alt="Screenshot 2026-01-23 161651" src="https://github.com/user-attachments/assets/f492343a-b844-42e6-bfe8-5335feb78930" />
@@ -52,5 +52,6 @@ A robust, 24/7 online examination platform built with Flutter. Designed for high
 
 
 <img width="297" height="318" alt="Screenshot 2026-01-23 162656" src="https://github.com/user-attachments/assets/9f1f155c-f795-4aad-87e0-8b7755e5efce" />
+
 
 
