@@ -34,7 +34,6 @@ A robust, 24/7 online examination platform built with Flutter. Designed for high
 
 
 
-<img width="492" height="597" alt="Screenshot 2026-01-23 161511" src="https://github.com/user-attachments/assets/b1953431-913f-4076-8cc6-9eb2b140c304" />
 
 
 
@@ -53,4 +52,5 @@ A robust, 24/7 online examination platform built with Flutter. Designed for high
 
 
 <img width="297" height="318" alt="Screenshot 2026-01-23 162656" src="https://github.com/user-attachments/assets/9f1f155c-f795-4aad-87e0-8b7755e5efce" />
+
 
